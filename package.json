@@ -1,0 +1,16 @@
+{
+  "name": "ts-math-range",
+  "version": "1.0.0",
+  "description": "Pure numeric range and interpolation utilities",
+  "main": "dist/mathRange.js",
+  "types": "dist/mathRange.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0"
+  },
+  "license": "MIT"
+}
